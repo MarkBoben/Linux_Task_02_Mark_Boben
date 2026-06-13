@@ -64,8 +64,8 @@ id student3
 ```
 
 ### Screenshots
-![Creating Users & Groups 1](Screenshots/Part-B_Creating_Users___Groups1.png)
-![Creating Users & Groups 2](Screenshots/Part-B_Creating_Users___Groups2.png)
+![Creating Users & Groups 1](Screenshots/Part-B_Creating_Users%20%26%20Groups1.png)
+![Creating Users & Groups 2](Screenshots/Part-B_Creating_Users%20%26%20Groups2.png)
 
 ### Summary
 Groups created: `interns`, `cyberteam`
@@ -117,7 +117,7 @@ ls -l security_policy.txt
 ```
 
 ### Screenshot
-![File Permissions](Screenshots/Part-_D_File_Permissions.png)
+![File Permissions](Screenshots/Part-%20D_File_Permissions.png)
 
 ### Summary
 File `security_policy.txt` taken through three permission stages:
@@ -130,7 +130,7 @@ File `security_policy.txt` taken through three permission stages:
 ## Part E: Permission Analysis
 
 ### Screenshot
-![Permission Analysis](Screenshots/Part-E_Permission__Analysis.png)
+![Permission Analysis](Screenshots/Part-E_Permission_%20Analysis.png)
 
 | Permission | Owner Rights | Group Rights | Other Rights | Real-World Use Case |
 |---|---|---|---|---|
@@ -145,7 +145,7 @@ File `security_policy.txt` taken through three permission stages:
 ## Part F: Security Challenge
 
 ### Screenshot
-![Security Challenge](Screenshots/Part-_F_Security_Challenge.png)
+![Security Challenge](Screenshots/Part-%20F_Security_Challenge.png)
 
 | File | Recommended Permission | Reason |
 |---|---|---|
@@ -161,20 +161,20 @@ The principle of least privilege is applied: each file gets the minimum permissi
 
 ## Part G: Linux Security Research
 
-**Why are file permissions important?**
+**1.Why are file permissions important?**
+
 They control who can read, write, or execute a file, preventing unauthorized access and protecting data confidentiality and integrity.
 
-**What happens if sensitive files are given 777 permissions?**
+**2.What happens if sensitive files are given 777 permissions?**
+
 Any user could read, modify, or execute the file, exposing it to data theft, tampering, or misuse.
 
-**What is the principle of Least Privilege?**
+**3.What is the principle of Least Privilege?**
+
 Giving users only the minimum access needed for their tasks, limiting damage if an account is compromised.
 
-**Why do organizations restrict user access?**
+**4.Why do organizations restrict user access?**
+
 To protect sensitive data, maintain stability, ensure accountability, and reduce the attack surface.
 
 ---
-
-## Submission
-- Folder: `Linux_Task_02_Mark`
-- Uploaded to GitHub repository (same repo, separate folder per task)
