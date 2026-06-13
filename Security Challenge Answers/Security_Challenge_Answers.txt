@@ -1,0 +1,45 @@
+Security Challenge Answers
+
+1)password_backup.txt
+
+Recommended Permission: 600
+
+Reason:
+This file may contain passwords or other sensitive information. Only the owner should be able to read and modify it. No other users should have access.
+
+Owner Rights: Read, Write
+Group Rights: No Access
+Other User Rights: No Access
+
+2)public_notice.txt
+
+Recommended Permission: 644
+
+Reason:
+This file contains information that should be available for everyone to read, but only the owner should be able to modify it.
+
+Owner Rights: Read, Write
+Group Rights: Read
+Other User Rights: Read
+
+3)system_log.txt
+
+Recommended Permission: 640
+
+Reason:
+System logs may contain important system information. The owner should be able to read and write the file, while authorized group members can read it. Other users should not have access.
+
+Owner Rights: Read, Write
+Group Rights: Read
+Other User Rights: No Access
+
+4)personal_notes.txt
+
+Recommended Permission: 600
+
+Reason:
+Personal notes are private and should only be accessible by the owner. This prevents unauthorized users from viewing or modifying the contents.
+
+Owner Rights: Read, Write
+Group Rights: No Access
+Other User Rights: No Access

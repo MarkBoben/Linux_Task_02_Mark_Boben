@@ -1,0 +1,31 @@
+# Permission Analysis
+
+## 755
+- Owner: rwx
+- Group: r-x
+- Others: r-x
+- Use Case: Directories and executable scripts
+
+## 644
+- Owner: rw-
+- Group: r--
+- Others: r--
+- Use Case: Documents and configuration files
+
+## 777
+- Owner: rwx
+- Group: rwx
+- Others: rwx
+- Use Case: Testing only (security risk)
+
+## 600
+- Owner: rw-
+- Group: ---
+- Others: ---
+- Use Case: Sensitive files and passwords
+
+## 700
+- Owner: rwx
+- Group: ---
+- Others: ---
+- Use Case: Private directories and personal scripts

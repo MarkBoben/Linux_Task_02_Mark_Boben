@@ -1,0 +1,17 @@
+# Linux Security Research
+
+1. Why are file permissions important?
+
+File permissions control who can read, write, or execute files and directories. They help protect sensitive data, prevent unauthorized access, and improve overall system security.
+
+2. What happens if sensitive files are given 777 permissions?
+
+With 777 permissions, every user can read, modify, and execute the file. This can lead to data theft, accidental changes, malware infections, and other security risks.
+
+3. What is the Principle of Least Privilege?
+
+The Principle of Least Privilege (PoLP) means giving users only the minimum permissions required to perform their tasks. This reduces the risk of mistakes, misuse, and security breaches.
+
+4. Why do organizations restrict user access?
+
+Organizations restrict user access to protect confidential information, prevent unauthorized changes, reduce security threats, and ensure users can only access resources necessary for their job roles.
