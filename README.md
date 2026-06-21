@@ -178,3 +178,5 @@ Giving users only the minimum access needed for their tasks, limiting damage if 
 To protect sensitive data, maintain stability, ensure accountability, and reduce the attack surface.
 
 ---
+Submitted as part of White Band Associates IT Internship Program
+
